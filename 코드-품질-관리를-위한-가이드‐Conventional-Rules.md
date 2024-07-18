@@ -35,7 +35,8 @@ IntelliJ IDEA에서 생산성을 높이기 위해 유용한 확장(플러그인)
 ### 주석
 - 클래스와 메서드 주석: Javadoc 스타일 (/** ... */)
 - 인라인 주석: 중요한 코드 라인에 대한 짧은 설명 (// ...)
-'''
+
+```
 public class UserService {
     private static final int MAX_USERS = 1000;
 
@@ -54,7 +55,7 @@ public class UserService {
         return userRepository.findById(userId);
     }
 }
-'''
+```
 
 ## 3. 깃 관리, 깃모지 및 커밋 가이드
 효율적인 Git 사용을 위한 규칙과 커밋 메시지에 이모지를 사용하는 방법입니다.
@@ -83,12 +84,12 @@ public class UserService {
 - ✅ test: 테스트 추가 또는 수정
 - 📦 chore: 기타 변경사항 (빌드, 도구 등)
 
-'''
+```
 🐛 fix: 로그인 오류 수정
 
 로그인 시 발생하던 NullPointerException을 수정했습니다.
 문제는 유효하지 않은 사용자 데이터 때문이었습니다.
-'''
+```
 
 가이드는 chatGPT를 사용해서 만들었습니다.
 위 가이드를 사용해서 앞으로 차차 제 코드 스타일을 맞춰갈 예정입니다.
